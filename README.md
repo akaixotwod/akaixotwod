@@ -16,6 +16,7 @@
 
 ## 🌐 Connect with me
 
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?logo=instagram&logoColor=white)](https://instagram.com/islem.ovoxo)
 [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:islemfekih020@gmail.com)
 [![Velours Cinéma](https://img.shields.io/badge/Live_Project-Velours_Cinéma-000000?logo=vercel&logoColor=white)](https://velours-cinema.vercel.app)
 
